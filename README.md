@@ -41,5 +41,3 @@ I also built [agents](https://github.com/rahulshendre/agents), which shows every
 ⚽ **Website:** https://rahulshendre.github.io
 📧 **Email:** rahulshendre789@gmail.com
 🔗 **LinkedIn:** https://linkedin.com/in/rahul-shendre
-<img width="300" height="300" alt="football" src="https://github.com/user-attachments/assets/5744d9ff-33b2-4324-84d7-2a61cd6d342c" />
-<img width="300" height="300" alt="football" src="https://github.com/user-attachments/assets/d6fc30e7-7290-450f-96a1-75cbbc3a98e5" />
