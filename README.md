@@ -1,6 +1,6 @@
 ## Hi 👋
 
-<a href="https://rahulshendre.github.io"><img align="right" width="150" src="football.webp" alt="A spinning football made of 0s and 1s. It opens my website." title="Open my website"></a>
+<a href="https://rahulshendre.com/"><img align="right" width="150" src="football.webp" alt="A spinning football made of 0s and 1s. It opens my website." title="Open my website"></a>
 
 I'm **Rahul**, an IT student based in India.
 
@@ -38,6 +38,6 @@ I also built [agents](https://github.com/rahulshendre/agents), which shows every
 
 ---
 
-⚽ **Website:** https://rahulshendre.github.io
+⚽ **Website:** https://rahulshendre.com/
 📧 **Email:** rahulshendre789@gmail.com
 🔗 **LinkedIn:** https://linkedin.com/in/rahul-shendre
